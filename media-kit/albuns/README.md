@@ -1,6 +1,6 @@
 # Acervo de Álbuns — Camila Silva
 Fonte: https://www.facebook.com/RainhaCamilaSilva/photos_albums
-Atualizado em 26/10/2026 · **75 álbuns · 8.969 fotos**
+**73 álbuns — 8.949 fotos**
 
 ## Estrutura
 ```
@@ -78,12 +78,10 @@ media-kit/albuns/
 64. **Festa Tri Troféu Nota 10** — 35 fotos
 65. **Camisa Verde e Branco 2008** — 11 fotos
 66. **Ensaio by Alex Nunes** — 21 fotos
-67. **Ensaio Awagun Modas** — 11 fotos
 68. **Ensaio IG/ Vai-Vai 2015** — 22 fotos
 69. **Ensaio RVSTG** — 20 fotos
 70. **Ensaio G1/ Mocidade Independente de Padre Miguel** — 10 fotos
 71. **Ensaio G1/ Vinhos do Brasil** — 15 fotos
-72. **Ensaio IG/ Despindo Camila Silva** — 9 fotos
 73. **Ensaio G1/ Sala São Paulo** — 11 fotos
 74. **Ensaio EGO/ Mocidade Indepedente de Padre Miguel** — 13 fotos
 75. **Ensaio IG/ Vai-Vai** — 15 fotos

@@ -1,4 +1,4 @@
-﻿(function () {
+(function () {
   "use strict";
 
   document.documentElement.classList.add("js");
@@ -98,7 +98,7 @@
       "gallery.hint": "Clique em uma imagem para ampliar.",
       "gallery.altProfile": "Retrato de Camila Silva em traje bege",
       "gallery.archiveLabel": "Acervo de álbuns",
-      "gallery.archiveTitle": "75 álbuns, 8.969 fotos.",
+      "gallery.archiveTitle": "73 álbuns, 8.949 fotos.",
       "gallery.archiveText": "Carnaval, ensaios, palcos e bastidores — todas as fotos organizadas por álbum.",
       "gallery.archiveCta": "See Album",
 
@@ -286,7 +286,7 @@
       "gallery.hint": "Click an image to enlarge.",
       "gallery.altProfile": "Portrait of Camila Silva in a beige outfit",
       "gallery.archiveLabel": "Album archive",
-      "gallery.archiveTitle": "75 albums, 8,969 photos.",
+      "gallery.archiveTitle": "73 albums, 8,949 photos.",
       "gallery.archiveText": "Carnival, editorials, stages and backstage — every photo organized by album.",
       "gallery.archiveCta": "See Album",
 
