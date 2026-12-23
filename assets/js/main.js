@@ -10,7 +10,7 @@
 
       "brand.role": "Bailarina de Samba & Modelo",
       "print.tag": "Camila Silva · Bailarina de Samba & Modelo",
-      "print.contact": "WhatsApp +353 85 817 2621",
+      "print.contact": "Email Contatorainhacamilasilva@gmail.com",
       "nav.about": "Sobre",
       "nav.career": "Carreira",
       "nav.gallery": "See Album",
@@ -91,6 +91,10 @@
       "intl.i4c": "Ásia e América do Norte",
       "intl.i4d": "Programas de intercâmbio cultural, apresentações e workshops apresentados para públicos internacionais, festivais e instituições culturais.",
       "intl.tag4": "Apresentação · Workshop",
+      "intl.i5c": "Alemanha",
+      "intl.i5city": "Stuttgart",
+      "intl.i5d": "Apresentação de samba e workshop cultural no rioca_hotel stuttgart, levando o ritmo e a energia do Carnaval brasileiro ao público internacional na Alemanha.",
+      "intl.tag5": "Apresentação · Workshop de samba",
 
       "gallery.label": "See Album",
       "gallery.title": "Presença em imagem.",
@@ -98,7 +102,7 @@
       "gallery.hint": "Clique em uma imagem para ampliar.",
       "gallery.altProfile": "Retrato de Camila Silva em traje bege",
       "gallery.archiveLabel": "Acervo de álbuns",
-      "gallery.archiveTitle": "73 álbuns, 8.949 fotos.",
+      "gallery.archiveTitle": "73 álbuns.",
       "gallery.archiveText": "Carnaval, ensaios, palcos e bastidores — todas as fotos organizadas por álbum.",
       "gallery.archiveCta": "See Album",
 
@@ -162,7 +166,7 @@
       "contact.label": "Contato",
       "contact.title": "Vamos levar o samba ao seu evento?",
       "contact.intro": "Disponível para apresentações, workshops, residências e programas culturais sob medida para festivais, instituições e eventos especiais.",
-      "contact.ctaWhats": "Falar no WhatsApp",
+      "contact.ctaEmail": "Enviar email",
       "contact.ctaInstagram": "Instagram",
       "contact.pressLabel": "Imprensa & contratações internacionais",
       "contact.mediaKitLabel": "Media kit",
@@ -177,7 +181,7 @@
       "contact.tick4": "Marcas, turismo & experiências culturais",
       "contact.tick5": "Shows e eventos especiais",
       "contact.note": "Os programas são adaptáveis a diferentes formatos, tamanhos de grupo e níveis de experiência. Residências podem ser desenhadas para programas artísticos de vários dias.",
-      "contact.alt": "Retrato editorial de Camila Silva com estampa de leopardo",
+      "contact.alt": "Camila Silva",
       "contact.caption": "Camila Silva · Dublin, Irlanda",
 
       "footer.close": "Trazendo o mais alto nível da cultura do samba brasileiro para o mundo.",
@@ -198,7 +202,7 @@
 
       "brand.role": "Samba Dancer & Model",
       "print.tag": "Camila Silva · Samba Dancer & Model",
-      "print.contact": "WhatsApp +353 85 817 2621",
+      "print.contact": "Email Contatorainhacamilasilva@gmail.com",
       "nav.about": "About",
       "nav.career": "Career",
       "nav.gallery": "See Album",
@@ -279,6 +283,10 @@
       "intl.i4c": "Asia & North America",
       "intl.i4d": "Cultural exchange programs, performances and workshops presented for international audiences, festivals and cultural institutions.",
       "intl.tag4": "Performance · Workshop",
+      "intl.i5c": "Germany",
+      "intl.i5city": "Stuttgart",
+      "intl.i5d": "Samba performance and cultural workshop at rioca_hotel stuttgart, bringing the rhythm and energy of the Brazilian Carnival to international audiences in Germany.",
+      "intl.tag5": "Performance · Samba Workshop",
 
       "gallery.label": "See Album",
       "gallery.title": "Presence, in frame.",
@@ -286,7 +294,7 @@
       "gallery.hint": "Click an image to enlarge.",
       "gallery.altProfile": "Portrait of Camila Silva in a beige outfit",
       "gallery.archiveLabel": "Album archive",
-      "gallery.archiveTitle": "73 albums, 8,949 photos.",
+      "gallery.archiveTitle": "73 albums.",
       "gallery.archiveText": "Carnival, editorials, stages and backstage — every photo organized by album.",
       "gallery.archiveCta": "See Album",
 
@@ -350,7 +358,7 @@
       "contact.label": "Contact",
       "contact.title": "Let's bring samba to your event?",
       "contact.intro": "Available for performances, workshops, residencies and cultural programs tailored for festivals, institutions and special events.",
-      "contact.ctaWhats": "Message on WhatsApp",
+      "contact.ctaEmail": "Send email",
       "contact.ctaInstagram": "Instagram",
       "contact.pressLabel": "Press & international bookings",
       "contact.mediaKitLabel": "Media kit",
@@ -365,7 +373,7 @@
       "contact.tick4": "Brands, tourism & cultural experiences",
       "contact.tick5": "Stage shows & special events",
       "contact.note": "Programs are adaptable to different formats, group sizes and experience levels. Residencies can be tailored for multi-day artistic programs.",
-      "contact.alt": "Editorial portrait of Camila Silva in leopard print",
+      "contact.alt": "Camila Silva",
       "contact.caption": "Camila Silva · Dublin, Ireland",
 
       "footer.close": "Bringing the highest level of Brazilian samba culture to the world.",
@@ -586,16 +594,19 @@
   const revealElements = $$(".reveal");
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  const heroMedia = $(".hero__media");
+  if (heroMedia) {
+    window.requestAnimationFrame(() => heroMedia.classList.add("is-ready"));
+  }
+
   if (prefersReducedMotion || !("IntersectionObserver" in window)) {
     revealElements.forEach((element) => element.classList.add("is-visible"));
   } else {
-    const revealObserver = new IntersectionObserver((entries, observer) => {
+    const revealObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-visible");
-        observer.unobserve(entry.target);
+        entry.target.classList.toggle("is-visible", entry.isIntersecting);
       });
-    }, { threshold: 0.1, rootMargin: "0px 0px -6% 0px" });
+    }, { threshold: 0.02, rootMargin: "0px 0px -4% 0px" });
 
     revealElements.forEach((element) => revealObserver.observe(element));
   }
@@ -672,6 +683,7 @@
     if (!lightbox) return;
     lightboxIndex = index;
     lightboxTrigger = trigger || null;
+    lightbox.classList.remove("is-closing");
     updateLightbox();
 
     if (typeof lightbox.showModal === "function") {
@@ -682,15 +694,22 @@
     }
   }
 
+  let lightboxClosing = false;
   function closeLightbox() {
-    if (!lightbox) return;
-    if (typeof lightbox.close === "function" && lightbox.open) {
-      lightbox.close();
-    } else {
-      lightbox.removeAttribute("open");
-      document.body.classList.remove("is-locked");
-      if (lightboxTrigger) lightboxTrigger.focus({ preventScroll: true });
-    }
+    if (!lightbox || lightboxClosing) return;
+    lightboxClosing = true;
+    lightbox.classList.add("is-closing");
+    window.setTimeout(() => {
+      if (typeof lightbox.close === "function" && lightbox.open) {
+        lightbox.close();
+      } else {
+        lightbox.removeAttribute("open");
+        document.body.classList.remove("is-locked");
+        if (lightboxTrigger) lightboxTrigger.focus({ preventScroll: true });
+      }
+      lightbox.classList.remove("is-closing");
+      lightboxClosing = false;
+    }, 220);
   }
 
   function stepLightbox(direction) {
@@ -706,6 +725,11 @@
   if (lightbox) {
     lightbox.addEventListener("click", (event) => {
       if (event.target === lightbox) closeLightbox();
+    });
+
+    lightbox.addEventListener("cancel", (event) => {
+      event.preventDefault();
+      closeLightbox();
     });
 
     lightbox.addEventListener("close", () => {

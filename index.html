@@ -9,7 +9,7 @@
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Camila Silva — Bailarina de Samba &amp; Modelo">
 <meta property="og:description" content="Samba brasileiro no mais alto nível. Contratações internacionais, performances, workshops e residências.">
-<meta property="og:image" content="assets/img/hero.jpg">
+<meta property="og:image" content="assets/img/hero-desktop.jpg">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
 <meta name="theme-color" content="#14100E">
@@ -30,7 +30,7 @@
 <header class="site-header" id="header">
   <div class="header__inner shell">
     <a class="brand" href="#inicio">
-      <span class="brand__name">Camila Silva</span>
+      <span class="brand__name glow-text" data-text="Camila Silva">Camila Silva</span>
       <span class="brand__role" data-i18n="brand.role">Bailarina de Samba &amp; Modelo</span>
     </a>
 
@@ -45,7 +45,7 @@
 
         <div class="nav__mobile-foot">
           <p class="nav__mobile-label" data-i18n="nav.mobileLabel">Contratações &amp; imprensa</p>
-          <a href="https://wa.me/353858172621?text=Ol%C3%A1%20quero%20te%20contratar%20para%20um%20evento" target="_blank" rel="noopener">WhatsApp · +353 85 817 2621</a>
+          <a href="mailto:Contatorainhacamilasilva@gmail.com">Email · Contatorainhacamilasilva@gmail.com</a>
           <a href="https://instagram.com/iamcamilasilva" target="_blank" rel="noopener">Instagram · @iamcamilasilva</a>
           <a class="btn btn--solid nav__mobile-cta" href="#contato" data-i18n="nav.cta">Contrate</a>
         </div>
@@ -73,7 +73,8 @@
   <section class="hero" id="inicio" aria-labelledby="heroTitle">
     <div class="hero__media">
       <picture>
-        <img src="background/background%201.png" alt="Retrato de Camila Silva com figurino claro de samba" data-i18n-alt="hero.alt" fetchpriority="high" decoding="async">
+        <source media="(max-width: 720px)" srcset="assets/img/hero-mobile.jpg">
+        <img src="assets/img/hero-desktop.jpg" alt="Retrato de Camila Silva" data-i18n-alt="hero.alt" fetchpriority="high" decoding="async">
       </picture>
     </div>
     <div class="hero__veil" aria-hidden="true"></div>
@@ -82,8 +83,8 @@
       <div class="hero__copy">
         <p class="section-label hero__eyebrow reveal" data-i18n="hero.eyebrow">Bailarina de Samba · Modelo · Rainha do Carnaval</p>
         <h1 class="hero__title reveal" id="heroTitle">
-          <span class="hero__first">Camila</span>
-          <span class="hero__last">Silva</span>
+          <span class="hero__first glow-text" data-text="Camila">Camila</span>
+          <span class="hero__last glow-text" data-text="Silva">Silva</span>
         </h1>
         <p class="hero__tagline reveal" data-i18n="hero.tagline">O samba brasileiro no mais alto nível.</p>
         <p class="hero__meta reveal" data-i18n="hero.meta">Dublin, Irlanda · Contratações internacionais</p>
@@ -139,15 +140,8 @@
       <div class="about__grid">
         <figure class="about__figure reveal">
           <picture>
-            <source type="image/webp" srcset="assets/img/optimized/feature-800.webp 800w, assets/img/optimized/feature-1200.webp 1200w, assets/img/optimized/feature-1387.webp 1387w" sizes="(max-width: 900px) 100vw, 42vw">
-            <img src="assets/img/feature.jpg" width="1387" height="768" alt="Camila Silva com figurino vermelho de carnaval" data-i18n-alt="about.alt" loading="lazy" decoding="async">
+            <img src="assets/img/about-camila.jpg" alt="Camila Silva" data-i18n-alt="about.alt" loading="lazy" decoding="async">
           </picture>
-          <div class="about__inset" aria-hidden="true">
-            <picture>
-              <source type="image/webp" srcset="assets/img/optimized/profile-480.webp 480w, assets/img/optimized/profile-760.webp 760w" sizes="220px">
-              <img src="assets/img/profile.jpg" width="1136" height="1600" alt="" loading="lazy" decoding="async">
-            </picture>
-          </div>
           <figcaption>
             <span data-i18n="about.caption">Rainha do Carnaval · Brasil</span>
             <span class="about__figmark" aria-hidden="true">Camila Silva</span>
@@ -293,6 +287,17 @@
               <p data-i18n="intl.i4d">Programas de intercâmbio cultural, apresentações e workshops apresentados para públicos internacionais, festivais e instituições culturais.</p>
             </div>
           </details>
+          <details class="topic">
+            <summary>
+              <span class="topic__num" aria-hidden="true">2026</span>
+              <span class="topic__title"><span data-i18n="intl.i5c">Alemanha</span> <small class="topic__city" data-i18n="intl.i5city">Stuttgart</small></span>
+              <span class="topic__meta" data-i18n="intl.tag5">Apresentação · Workshop de samba</span>
+              <span class="topic__icon" aria-hidden="true"></span>
+            </summary>
+            <div class="topic__body">
+              <p data-i18n="intl.i5d">Apresentação de samba e workshop cultural no rioca_hotel stuttgart, levando o ritmo e a energia do Carnaval brasileiro ao público internacional na Alemanha.</p>
+            </div>
+          </details>
         </div>
       </div>
     </div>
@@ -314,7 +319,7 @@
       <div class="gallery__archive reveal">
         <div>
           <p class="gallery__archive-label" data-i18n="gallery.archiveLabel">Acervo completo</p>
-          <h3 class="gallery__archive-title" data-i18n="gallery.archiveTitle">73 álbuns, 8.949 fotos.</h3>
+          <h3 class="gallery__archive-title" data-i18n="gallery.archiveTitle">73 álbuns.</h3>
           <p class="gallery__archive-text" data-i18n="gallery.archiveText">Todas as fotos da página oficial organizadas por álbum — carnaval, ensaios, palcos e bastidores.</p>
         </div>
         <a class="btn btn--solid" href="media-kit/albuns/index.html" data-i18n="gallery.archiveCta">See Album</a>
@@ -562,8 +567,8 @@
         <p class="contact__lead reveal" data-i18n="contact.intro">Camila Silva está disponível para contratações internacionais, incluindo apresentações, workshops, residências e programas culturais. Os programas são sob medida para festivais, instituições culturais, escolas de dança e eventos especiais.</p>
 
         <div class="contact__actions reveal">
-          <a class="btn btn--solid" href="https://wa.me/353858172621?text=Ol%C3%A1%20quero%20te%20contratar%20para%20um%20evento" target="_blank" rel="noopener">
-            <span data-i18n="contact.ctaWhats">Falar no WhatsApp</span>
+          <a class="btn btn--solid" href="mailto:Contatorainhacamilasilva@gmail.com">
+            <span data-i18n="contact.ctaEmail">Enviar email</span>
             <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
           <a class="btn btn--outline" href="https://instagram.com/iamcamilasilva" target="_blank" rel="noopener" data-i18n="contact.ctaInstagram">Instagram</a>
@@ -573,8 +578,8 @@
 
         <address class="contact__details reveal">
           <div class="contact__detail">
-            <span class="contact__dt">WhatsApp</span>
-            <a class="contact__dd" href="https://wa.me/353858172621?text=Ol%C3%A1%20quero%20te%20contratar%20para%20um%20evento" target="_blank" rel="noopener">+353 85 817 2621</a>
+            <span class="contact__dt">Email</span>
+            <a class="contact__dd" href="mailto:Contatorainhacamilasilva@gmail.com">Contatorainhacamilasilva@gmail.com</a>
           </div>
           <div class="contact__detail">
             <span class="contact__dt">Instagram</span>
@@ -616,8 +621,7 @@
 
     <figure class="contact__media">
       <picture>
-        <source type="image/webp" srcset="assets/img/optimized/contact-800.webp 800w, assets/img/optimized/contact-1200.webp 1200w, assets/img/optimized/contact-1372.webp 1372w" sizes="(max-width: 900px) 100vw, 45vw">
-        <img src="assets/img/contact.jpg" width="1372" height="768" alt="Retrato editorial de Camila Silva com estampa de leopardo" data-i18n-alt="contact.alt" loading="lazy" decoding="async">
+        <img src="assets/img/contact.jpg" alt="Camila Silva" data-i18n-alt="contact.alt" loading="lazy" decoding="async">
       </picture>
       <figcaption>
         <span data-i18n="contact.caption">Camila Silva · Dublin, Irlanda</span>
@@ -632,7 +636,7 @@
   <div class="shell">
     <div class="footer__top">
       <div class="footer__brand">
-        <a class="footer__name" href="#inicio">Camila Silva</a>
+        <a class="footer__name glow-text" href="#inicio" data-text="Camila Silva">Camila Silva</a>
         <span class="footer__role" data-i18n="brand.role">Bailarina de Samba &amp; Modelo</span>
         <p class="footer__close" data-i18n="footer.close">Trazendo o mais alto nível da cultura do samba brasileiro para o mundo.</p>
       </div>
@@ -647,7 +651,7 @@
       </nav>
 
       <div class="footer__links">
-        <a href="https://wa.me/353858172621?text=Ol%C3%A1%20quero%20te%20contratar%20para%20um%20evento" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:Contatorainhacamilasilva@gmail.com">Email</a>
         <a href="https://instagram.com/iamcamilasilva" target="_blank" rel="noopener">Instagram</a>
         <a href="Camila-Silva-Media-Kit-PT.pdf" download data-download="pdf" data-i18n="footer.mediaKit">Media kit · PDF</a>
       </div>
@@ -665,7 +669,7 @@
 </footer>
 
 <div class="print-foot" aria-hidden="true">
-  <span data-i18n="print.contact">WhatsApp +353 85 817 2621</span>
+  <span data-i18n="print.contact">Email Contatorainhacamilasilva@gmail.com</span>
   <span>@iamcamilasilva</span>
 </div>
 
