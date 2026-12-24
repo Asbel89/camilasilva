@@ -17,6 +17,7 @@
   --text-inv:#f4eee4;
   --text-inv-soft:rgba(244,238,228,.72);
   --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --script:"Great Vibes","Brush Script MT",cursive;
   --sans:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
   --shell:1320px;
   --gutter:clamp(1.25rem,4vw,4.5rem);
@@ -30,6 +31,7 @@ html{
   scroll-padding-top:6.5rem;
   -webkit-text-size-adjust:100%;
 }
+html:has(.site-header.is-stuck){scroll-padding-top:5.5rem}
 
 body{
   margin:0;
@@ -399,8 +401,23 @@ svg{display:block}
 }
 .hero__copy{grid-column:2;grid-row:1;align-self:center;max-width:620px}
 .hero .section-label{color:var(--copper);margin-bottom:1rem}
+.hero__eyebrow{
+  text-shadow:
+    0 1px 2px rgba(20,16,14,.9),
+    0 0 10px rgba(20,16,14,.85),
+    0 0 22px rgba(201,145,114,.35);
+}
+/* letter-fade spans must flow inline, not become flex items with a gap */
+.js .section-label.has-letter-fade{display:block}
+.js .section-label.has-letter-fade::after{
+  display:inline-block;
+  vertical-align:middle;
+  margin-left:.7rem;
+}
 .hero .section-label__num{display:none}
 .hero__title{
+  width:fit-content;
+  max-width:100%;
   margin:0 0 1.35rem;
   font-size:clamp(4rem,8.6vw,8.5rem);
   font-weight:360;
@@ -409,13 +426,21 @@ svg{display:block}
   color:var(--ivory);
   text-wrap:nowrap;
 }
-.hero__first{display:block}
+.hero__first{position:relative;display:block;z-index:1}
 .hero__last{
+  position:relative;
+  z-index:2;
   display:block;
-  padding-left:.55em;
+  margin-top:-.18em;
+  text-align:right;
   color:var(--rose);
-  font-style:italic;
-  font-weight:300;
+  font-family:var(--script);
+  font-size:.88em;
+  font-style:normal;
+  font-weight:400;
+  letter-spacing:0;
+  line-height:.9;
+  text-shadow:0 2px 12px rgba(20,16,14,.65);
 }
 .hero__tagline{
   max-width:20ch;
@@ -984,19 +1009,23 @@ svg{display:block}
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
   gap:clamp(1rem,2vw,1.75rem);
-  align-items:start;
+  align-items:stretch;
 }
-.reel{margin:0}
-.reel:nth-child(2),
-.reel:nth-child(5){margin-top:clamp(1.5rem,4vw,3.5rem)}
+.reel{
+  display:flex;
+  flex-direction:column;
+  margin:0;
+  border:1px solid var(--line-inv);
+  background:var(--ink-2);
+}
 .reel__frame{
   position:relative;
   overflow:hidden;
   aspect-ratio:9 / 16;
-  border:1px solid var(--line-inv);
-  background:var(--ink-2);
+  background:var(--ink);
 }
 .reel__frame video{
+  display:block;
   width:100%;
   height:100%;
   object-fit:cover;
@@ -1006,38 +1035,40 @@ svg{display:block}
   inset:0;
   display:grid;
   place-items:center;
-  background:linear-gradient(to top,rgba(20,16,14,.6),rgba(20,16,14,.08) 62%);
+  background:linear-gradient(to top,rgba(20,16,14,.62),rgba(20,16,14,.05) 60%);
   color:var(--ivory);
-  transition:opacity .35s var(--ease);
+  transition:opacity .24s var(--ease),background .24s var(--ease);
 }
+.reel__toggle[hidden]{display:none}
 .reel__play{
   display:grid;
   place-items:center;
-  width:4rem;
-  height:4rem;
+  width:3.75rem;
+  height:3.75rem;
   border:1px solid rgba(244,238,228,.62);
-  background:rgba(20,16,14,.32);
-  transition:background .3s var(--ease),border-color .3s var(--ease),transform .3s var(--ease);
+  background:rgba(20,16,14,.38);
+  transition:background .24s var(--ease),border-color .24s var(--ease);
 }
 .reel__play svg{margin-left:3px}
-.reel__frame:hover .reel__play{background:var(--wine);border-color:var(--wine);transform:scale(1.04)}
+.reel__frame:hover .reel__play{background:var(--wine);border-color:var(--wine)}
 .reel__meta{
   display:flex;
-  align-items:flex-start;
-  justify-content:space-between;
-  gap:1rem;
-  padding-top:.85rem;
+  flex-direction:column;
+  gap:.5rem;
+  margin:0;
+  padding:1rem 1.1rem 1.15rem;
+  border-top:1px solid var(--line-inv);
 }
 .reel__label{
-  color:var(--text-inv-soft);
-  font-size:.6rem;
+  color:var(--ivory);
+  font-size:.62rem;
   font-weight:500;
   letter-spacing:.14em;
   line-height:1.45;
   text-transform:uppercase;
 }
 .reel__link{
-  flex:0 0 auto;
+  align-self:flex-start;
   color:var(--copper);
   font-size:.58rem;
   font-weight:500;
@@ -1362,6 +1393,7 @@ a.contact__dd:hover{color:var(--copper)}
   line-height:1.1;
   transition:color .3s var(--ease);
 }
+.footer__name:hover{color:var(--copper)}
 
 .footer__role{
   display:block;
@@ -1459,12 +1491,36 @@ a.contact__dd:hover{color:var(--copper)}
 .js .hero__copy > .reveal:nth-child(4){transition-delay:.18s}
 .js .hero__copy > .reveal:nth-child(5){transition-delay:.23s}
 .js .hero__copy > .reveal:nth-child(6){transition-delay:.28s}
+.js .hero__proof{position:relative;border-top-color:transparent}
+.js .hero__proof::before{
+  content:"";
+  position:absolute;
+  top:-1px;
+  left:0;
+  width:100%;
+  height:1px;
+  background:linear-gradient(90deg,var(--copper),var(--line-inv));
+  transform:scaleX(0);
+  transform-origin:left center;
+}
+.js .hero__proof.is-visible::before{animation:proofLine .65s var(--ease) .06s both!important}
+@keyframes proofLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .js .hero__proof.reveal{transition-delay:.2s}
-.js .hero__proof > li{opacity:0;transition:opacity .28s var(--ease)}
-.js .hero__proof.is-visible > li{opacity:1}
+.js .hero__proof > li{opacity:0;transform:translateY(8px);transition:opacity .24s var(--ease),transform .24s var(--ease)}
+.js .hero__proof.is-visible > li{opacity:1;transform:none}
 .js .hero__proof.is-visible > li:nth-child(1){transition-delay:.24s}
 .js .hero__proof.is-visible > li:nth-child(2){transition-delay:.3s}
 .js .hero__proof.is-visible > li:nth-child(3){transition-delay:.36s}
+/* staggered pop + count-up on the hero numbers */
+.js .hero__proof.is-visible > li strong{display:inline-block;animation:statPop .55s var(--ease) both!important}
+.js .hero__proof.is-visible > li:nth-child(1) strong{animation-delay:.24s!important}
+.js .hero__proof.is-visible > li:nth-child(2) strong{animation-delay:.3s!important}
+.js .hero__proof.is-visible > li:nth-child(3) strong{animation-delay:.36s!important}
+@keyframes statPop{
+  0%{opacity:0;transform:translateY(10px) scale(.94)}
+  60%{opacity:1;transform:translateY(-2px) scale(1.02)}
+  100%{opacity:1;transform:none}
+}
 
 .js .career__grid > .reveal:nth-child(2){transition-delay:.05s}
 .js .career__grid > .reveal:nth-child(3){transition-delay:.1s}
@@ -1481,8 +1537,33 @@ a.contact__dd:hover{color:var(--copper)}
 .js .hero__media img{opacity:0;transition:opacity .3s var(--ease)}
 .js .hero__media.is-ready img{opacity:1}
 
-/* header fade in */
-.js .site-header{animation:fadeIn .25s var(--ease) both}
+/* header fade in — soft staggered entrance */
+.js .site-header{animation:fadeIn .4s var(--ease) both}
+@keyframes headerFadeIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.js .site-header .brand{animation:headerFadeIn .45s var(--ease) .04s both!important}
+.js .site-header .nav__links > a:nth-child(1){animation:headerFadeIn .45s var(--ease) .08s both!important}
+.js .site-header .nav__links > a:nth-child(2){animation:headerFadeIn .45s var(--ease) .12s both!important}
+.js .site-header .nav__links > a:nth-child(3){animation:headerFadeIn .45s var(--ease) .16s both!important}
+.js .site-header .nav__links > a:nth-child(4){animation:headerFadeIn .45s var(--ease) .2s both!important}
+.js .site-header .nav__links > a:nth-child(5){animation:headerFadeIn .45s var(--ease) .24s both!important}
+.js .site-header .nav__links > a:nth-child(6){animation:headerFadeIn .45s var(--ease) .28s both!important}
+.js .site-header .lang{animation:headerFadeIn .45s var(--ease) .22s both!important}
+.js .site-header .header__cta{animation:headerFadeIn .45s var(--ease) .28s both!important}
+.js .site-header .burger{animation:headerFadeIn .45s var(--ease) .1s both!important}
+
+/* fade in on letters / words while scrolling */
+.js .has-letter-fade.reveal,
+.js .hero__title:has(.has-letter-fade){opacity:1}
+.js .fade-word{
+  display:inline-block;
+  white-space:nowrap;
+}
+.js .fade-unit{
+  display:inline-block;
+  opacity:0;
+  transition:opacity .5s var(--ease)!important;
+}
+.js .has-letter-fade.is-letter-visible .fade-unit{opacity:1}
 
 /* keep every transition and animation snappy */
 *,*::before,*::after{
@@ -1490,143 +1571,57 @@ a.contact__dd:hover{color:var(--copper)}
   animation-duration:.24s!important;
 }
 
-/* ---------- luminous "Camila Silva" glow ---------- */
-/* gradient glow + multi-layer neon text shadow */
-.glow-text{
-  position:relative;
-  background-image:linear-gradient(100deg,
-    var(--ivory) 0%,var(--rose) 22%,var(--copper) 46%,
-    var(--ivory) 68%,var(--rose) 86%,var(--copper) 100%);
-  background-size:220% 100%;
-  background-position:0% 50%;
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
-  text-shadow:
-    0 0 2px rgba(244,238,228,.5),
-    0 0 10px rgba(201,145,114,.42),
-    0 0 26px rgba(201,145,114,.24),
-    0 0 52px rgba(91,26,34,.32),
-    0 2px 1px rgba(20,16,14,.4);
-  animation:glowGradient 7s ease-in-out infinite!important;
+/* ---------- follow modal ---------- */
+.follow-modal{
+  width:min(92vw,440px);
+  margin:auto;
+  padding:2.4rem 2.2rem 2.2rem;
+  border:1px solid var(--line-inv);
+  background:var(--ink-2);
+  color:var(--ivory);
+  box-shadow:0 24px 80px rgba(0,0,0,.45);
 }
-/* shimmer: soft metallic highlight moving gradually across letters */
-.glow-text::before{
-  content:attr(data-text);
+.follow-modal::backdrop{background:rgba(10,7,6,.82)}
+.follow-modal[open]{animation:fadeIn .22s var(--ease) both}
+.follow-modal.is-closing{animation:fadeOut .22s var(--ease) both}
+.follow-modal__close{
   position:absolute;
-  inset:0;
-  padding-left:inherit;
-  pointer-events:none;
-  background-image:linear-gradient(110deg,
-    transparent 10%,rgba(231,200,184,.55) 30%,
-    rgba(255,250,242,.75) 50%,rgba(201,145,114,.5) 70%,transparent 90%);
-  background-size:200% 100%;
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
-  opacity:.15;
-  animation:glowShimmer 4.5s ease-in-out infinite!important;
+  top:1rem;
+  right:1rem;
+  display:grid;
+  place-items:center;
+  width:40px;
+  height:40px;
+  color:var(--text-inv-soft);
+  transition:color .22s var(--ease);
 }
-/* animated shine: horizontal light beam sweeping through the letters */
-.glow-text::after{
-  content:attr(data-text);
-  position:absolute;
-  inset:0;
-  padding-left:inherit;
-  pointer-events:none;
-  background-image:linear-gradient(105deg,
-    transparent 34%,rgba(255,248,238,.15) 44%,
-    rgba(255,252,244,.92) 50%,rgba(255,248,238,.15) 56%,transparent 66%);
-  background-size:250% 100%;
-  background-position:200% 0;
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
-  animation:glowShine 5.5s linear infinite!important;
+.follow-modal__close:hover{color:var(--copper)}
+.follow-modal__eyebrow{
+  margin-bottom:.9rem;
+  color:var(--copper);
+  font-size:.6rem;
+  font-weight:500;
+  letter-spacing:.2em;
+  text-transform:uppercase;
 }
-@keyframes glowGradient{
-  0%,100%{background-position:0% 50%}
-  50%{background-position:100% 50%}
+.follow-modal__title{
+  max-width:18ch;
+  font-size:clamp(1.7rem,4vw,2.2rem);
+  line-height:1.1;
 }
-@keyframes glowShimmer{
-  0%,100%{opacity:.1;background-position:0% 50%}
-  50%{opacity:.55;background-position:100% 50%}
+.follow-modal__text{
+  margin-top:1rem;
+  color:var(--text-inv-soft);
+  font-size:.95rem;
+  line-height:1.6;
 }
-@keyframes glowShine{
-  0%{background-position:200% 0}
-  55%,100%{background-position:-80% 0}
+.follow-modal__actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.75rem;
+  margin-top:1.75rem;
 }
-
-/* readable warm gradient when the header sits on a light background */
-.site-header.is-stuck .brand__name{
-  background-image:linear-gradient(100deg,
-    var(--ink) 0%,var(--wine) 32%,var(--copper) 52%,var(--wine) 74%,var(--ink) 100%);
-  text-shadow:
-    0 0 2px rgba(91,26,34,.2),
-    0 0 12px rgba(201,145,114,.24),
-    0 0 26px rgba(91,26,34,.14);
-}
-.site-header.is-stuck .brand__name::after{
-  background-image:linear-gradient(105deg,
-    transparent 34%,rgba(255,235,215,.3) 46%,
-    rgba(255,248,238,.7) 50%,rgba(255,235,215,.3) 54%,transparent 66%);
-}
-.site-header.is-stuck .brand__name::before{opacity:.08}
-
-/* ambient glow around the main titles */
-.hero__title,.contact h2{position:relative;isolation:isolate}
-.hero__title::before,
-.contact h2::before{
-  content:"";
-  position:absolute;
-  inset:-12% -14% -10% -12%;
-  z-index:-1;
-  pointer-events:none;
-  background:radial-gradient(ellipse at 52% 46%,
-    rgba(201,145,114,.24) 0%,rgba(231,200,184,.1) 38%,
-    rgba(91,26,34,.08) 62%,transparent 78%);
-  animation:glowAmbient 6s ease-in-out infinite alternate!important;
-}
-@keyframes glowAmbient{
-  from{opacity:.55}
-  to{opacity:1}
-}
-.display{
-  text-shadow:0 0 1px rgba(201,145,114,.14),0 0 20px rgba(201,145,114,.12);
-}
-.section--light .display{
-  text-shadow:0 0 1px rgba(91,26,34,.08),0 0 22px rgba(201,145,114,.18);
-}
-
-/* hover glow on interactive text */
-.brand:hover .brand__name,
-.footer__name:hover,
-.nav__links > a:hover,
-.footer__nav a:hover,
-.footer__links a:hover,
-a.contact__dd:hover,
-.hero__kit:hover,
-.hero__scroll:hover,
-.about__figmark:hover{
-  text-shadow:
-    0 0 3px rgba(244,238,228,.55),
-    0 0 12px rgba(201,145,114,.55),
-    0 0 28px rgba(201,145,114,.3);
-}
-.brand:hover .brand__name,
-.footer__name:hover{
-  text-shadow:
-    0 0 3px rgba(255,250,242,.9),
-    0 0 14px rgba(201,145,114,.8),
-    0 0 32px rgba(201,145,114,.5),
-    0 0 64px rgba(91,26,34,.5);
-}
-.site-header.is-stuck .brand:hover .brand__name{
-  text-shadow:
-    0 0 3px rgba(91,26,34,.35),
-    0 0 14px rgba(201,145,114,.5),
-    0 0 30px rgba(91,26,34,.25);
-}
+.follow-modal .btn{flex:1 1 auto}
 
 /* ---------- responsive ---------- */
 @media (max-width:1200px){
@@ -1752,8 +1747,6 @@ a.contact__dd:hover,
   .intl__item{grid-template-columns:70px minmax(0,1fr);gap:1rem 1.5rem}
   .intl__desc{grid-column:2}
   .reels{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .reel:nth-child(2),
-  .reel:nth-child(5){margin-top:0}
   .social{grid-template-columns:1fr 1fr;gap:2rem}
   .social__intro{grid-column:1 / -1}
   .social__stats{grid-column:1}
@@ -1776,9 +1769,13 @@ a.contact__dd:hover,
   :root{--gutter:1.25rem}
   body{font-size:16px}
   .shell{max-width:100%}
-  .brand__role{font-size:.46rem;letter-spacing:.18em}
+  .brand__name{font-size:1.02rem}
+  .brand__role{font-size:.44rem;letter-spacing:.14em}
+  .lang{min-height:44px;padding:.4rem .35rem}
   .hero__inner{padding-top:8rem}
-  .hero__title{font-size:clamp(3.55rem,17vw,5.2rem)}
+  .hero__eyebrow{max-width:30ch;font-size:.6rem;letter-spacing:.16em;line-height:1.55}
+  .hero__title{font-size:clamp(3.1rem,15vw,5.2rem)}
+  .hero__last{font-size:.88em;margin-top:-.14em}
   .hero__tagline{max-width:18ch;font-size:1.2rem}
   .hero__meta{font-size:.58rem;letter-spacing:.15em}
   .hero__actions .btn,
@@ -1794,7 +1791,7 @@ a.contact__dd:hover,
   .section-head{margin-bottom:2.5rem}
   .about__figure{max-width:none}
   .about__inset{display:none}
-  .about__figure > picture img{aspect-ratio:4 / 5;object-position:95% 22%}
+  .about__figure > picture img{aspect-ratio:4 / 5;object-position:center 20%}
   .about__figure figcaption{font-size:.53rem;letter-spacing:.12em}
   .about__numbers{grid-template-columns:1fr 1fr;gap:1.25rem;margin:2rem 0}
   .about__numbers div:last-child{grid-column:1 / -1}
@@ -1837,16 +1834,16 @@ a.contact__dd:hover,
   .reels__hint::after{content:"";width:26px;height:1px;background:currentColor;opacity:.5}
   .reels{
     display:flex;
-    gap:.8rem;
+    gap:.85rem;
     margin-inline:calc(var(--gutter) * -1);
-    padding:0 var(--gutter) .9rem;
+    padding:0 var(--gutter) 1rem;
     overflow-x:auto;
     scroll-snap-type:x mandatory;
     scrollbar-width:thin;
     overscroll-behavior-x:contain;
   }
-  .reel{flex:0 0 78%;scroll-snap-align:center;margin-top:0!important}
-  .reel__meta{flex-direction:column;gap:.2rem}
+  .reel{flex:0 0 76%;scroll-snap-align:center}
+  .reel__meta{padding:.85rem .9rem 1rem}
   .social{grid-template-columns:1fr;gap:1.75rem}
   .social__intro,
   .social__stats,
@@ -1875,10 +1872,11 @@ a.contact__dd:hover,
   .contact__panel{padding:4rem 1.25rem}
   .contact h2{font-size:clamp(2.4rem,10vw,3.2rem);max-width:14ch}
   .contact__details{grid-template-columns:1fr;gap:0}
+  .contact__dd{overflow-wrap:anywhere;font-size:.95rem}
   .contact__press{margin-top:2rem}
   .ticks{grid-template-columns:1fr}
   .contact__media{height:60vh;min-height:380px}
-  .contact__media img{object-position:78% 18%}
+  .contact__media img{object-position:center 20%}
   .contact__media figcaption{left:.85rem;bottom:.85rem}
   .footer__top{grid-template-columns:1fr;gap:2rem}
   .footer__brand{grid-column:1}
@@ -1892,10 +1890,19 @@ a.contact__dd:hover,
   .lightbox__nav{position:absolute;top:calc(50% - 23px);width:40px;height:40px;background:rgba(20,16,14,.75)}
   .lightbox__nav--prev{left:.35rem}
   .lightbox__nav--next{right:.35rem}
+  .nav__mobile-foot > a:not(.btn){
+    overflow-wrap:anywhere;
+    word-break:break-word;
+    text-transform:none;
+    letter-spacing:.1em;
+  }
+  .follow-modal{padding:2rem 1.25rem 1.25rem}
+  .follow-modal__actions .btn{flex:1 1 100%}
 }
 
 @media (max-width:390px){
-  .hero__title{font-size:3.55rem}
+  .hero__title{font-size:clamp(2.75rem,13.5vw,3.4rem)}
+  .hero__last{font-size:.85em}
   .hero__proof span{font-size:.5rem}
   .hero__proof strong{font-size:1.4rem}
   .nav__links > a{font-size:1.85rem}
@@ -1916,11 +1923,15 @@ a.contact__dd:hover,
     scroll-behavior:auto!important;
   }
   .js .reveal{opacity:1!important;transform:none!important}
+  .js .fade-unit{opacity:1!important;transition:none!important}
+  .js .site-header .brand,.js .site-header .nav__links > a,
+  .js .site-header .lang,.js .site-header .header__cta,
+  .js .site-header .burger{animation:none!important}
   .js .hero__proof > li{opacity:1!important;transform:none!important}
+  .js .hero__proof::before{transform:scaleX(1)!important;animation:none!important}
+  .js .hero__proof.is-visible > li strong{animation:none!important}
   .js .hero__media img{transform:none!important}
   .reel__frame:hover video{transform:none}
-  .glow-text,.glow-text::before,.glow-text::after,
-  .hero__title::before,.contact h2::before{animation:none!important}
 }
 
 /* ---------- print ---------- */
@@ -1932,12 +1943,9 @@ a.contact__dd:hover,
   html,body{background:#fff!important;color:#111!important}
   body{font-size:9.5pt;line-height:1.5;overflow:visible!important}
   *{animation:none!important;transition:none!important;box-shadow:none!important;text-shadow:none!important}
-  .glow-text,.glow-text::before,.glow-text::after,
-  .hero__title::before,.contact h2::before{background:none!important;color:inherit!important;display:none!important}
-  .glow-text{display:inline!important}
-  .js .reveal{opacity:1!important;transform:none!important}
+  .js .reveal,.js .fade-unit{opacity:1!important;transform:none!important}
 
-  .site-header,.skip-link,.toast,.lightbox,.nav,#videos,
+  .site-header,.skip-link,.toast,.lightbox,.follow-modal,.nav,#videos,
   .hero__actions,.hero__kit,.hero__scroll,.hero__proof,
   .reels,.reels__hint,.social,.gallery__hint,.gallery__zoom,
   .programs__cta,.contact__actions,.contact__media,.footer{display:none!important}

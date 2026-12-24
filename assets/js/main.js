@@ -193,7 +193,12 @@
       "lightbox.close": "Fechar galeria",
       "lightbox.prev": "Imagem anterior",
       "lightbox.next": "Próxima imagem",
-      "toast.copied": "Handle copiado"
+      "toast.copied": "Handle copiado",
+      "follow.close": "Fechar",
+      "follow.eyebrow": "Instagram · @iamcamilasilva",
+      "follow.title": "Você já segue a Camila Silva?",
+      "follow.text": "Acompanhe os bastidores, ensaios e novidades do samba direto no Instagram.",
+      "follow.cta": "Seguir no Instagram"
     },
 
     en: {
@@ -219,7 +224,7 @@
       "aria.copy": "Copy @iamcamilasilva",
 
       "hero.alt": "Portrait of Camila Silva in a light samba costume",
-      "hero.eyebrow": "Samba Dancer · Model · Queen of Carnival",
+      "hero.eyebrow": "Samba Dancer · Model · Queen of Carnaval",
       "hero.tagline": "Brazilian samba at its highest level.",
       "hero.meta": "Dublin, Ireland · International bookings",
       "hero.cta1": "Book for your event",
@@ -385,7 +390,12 @@
       "lightbox.close": "Close gallery",
       "lightbox.prev": "Previous image",
       "lightbox.next": "Next image",
-      "toast.copied": "Handle copied"
+      "toast.copied": "Handle copied",
+      "follow.close": "Close",
+      "follow.eyebrow": "Instagram · @iamcamilasilva",
+      "follow.title": "Do you already follow Camila Silva?",
+      "follow.text": "Follow for behind-the-scenes, rehearsals and samba updates on Instagram.",
+      "follow.cta": "Follow on Instagram"
     }
   };
 
@@ -411,6 +421,10 @@
   let toastTimer = 0;
   let lightboxIndex = 0;
   let lightboxTrigger = null;
+  let refreshLetterFades = () => {};
+  let proofStatsPlayed = false;
+  let proofStatRun = 0;
+  let proofStatFrames = [];
 
   const header = $("#header");
   const navLinks = $("#navLinks");
@@ -425,13 +439,13 @@
   const lightboxCount = $("#lightboxCount");
   const toast = $("#toast");
 
-  const pdfForLang = () => lang === "pt"
-    ? "Camila-Silva-Media-Kit-PT.pdf"
-    : "Camila-Silva-Media-Kit.pdf";
+  const PDF_FILE = "Camila-Silva-Media.pdf";
+  const pdfForLang = () => PDF_FILE;
 
   const currentDictionary = () => I18N[lang] || I18N.pt;
 
   function applyLanguage(next) {
+    finishProofStats();
     lang = I18N[next] ? next : "pt";
     safeStorage.set("cs-lang", lang);
 
@@ -474,6 +488,7 @@
     }
 
     if (lightbox && lightbox.open) updateLightbox();
+    refreshLetterFades();
   }
 
   function setMenu(open, restoreFocus) {
@@ -599,12 +614,74 @@
     window.requestAnimationFrame(() => heroMedia.classList.add("is-ready"));
   }
 
+  const proofStats = $$(".hero__proof [data-stat]");
+
+  function proofStatFinal(element) {
+    const key = element.getAttribute("data-i18n");
+    if (key && currentDictionary()[key] != null) return String(currentDictionary()[key]);
+    if (!element.dataset.statFinal) element.dataset.statFinal = element.textContent;
+    return element.dataset.statFinal;
+  }
+
+  function finishProofStats() {
+    proofStatRun += 1;
+    proofStatFrames.forEach((id) => window.cancelAnimationFrame(id));
+    proofStatFrames = [];
+    proofStats.forEach((element) => {
+      element.textContent = proofStatFinal(element);
+    });
+  }
+
+  function runProofStats() {
+    if (proofStatsPlayed) return;
+    proofStatsPlayed = true;
+    if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+      finishProofStats();
+      return;
+    }
+
+    const run = proofStatRun;
+    const duration = 720;
+    proofStats.forEach((element, index) => {
+      const finalText = proofStatFinal(element);
+      const match = finalText.match(/^(\d+)(.*)$/s);
+      if (!match) return;
+      const target = Number(match[1]);
+      const digits = match[1].length;
+      const suffix = match[2];
+      const start = performance.now() + index * 140;
+      let frameId = 0;
+
+      element.textContent = String(0).padStart(digits, "0") + suffix;
+
+      const step = (now) => {
+        if (run !== proofStatRun) return;
+        const progress = Math.min(Math.max((now - start) / duration, 0), 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        element.textContent = (progress >= 1
+          ? match[1]
+          : String(Math.round(target * eased)).padStart(digits, "0")) + suffix;
+        if (progress < 1) {
+          frameId = window.requestAnimationFrame(step);
+          proofStatFrames.push(frameId);
+        }
+      };
+
+      frameId = window.requestAnimationFrame(step);
+      proofStatFrames.push(frameId);
+    });
+  }
+
   if (prefersReducedMotion || !("IntersectionObserver" in window)) {
     revealElements.forEach((element) => element.classList.add("is-visible"));
+    runProofStats();
   } else {
     const revealObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         entry.target.classList.toggle("is-visible", entry.isIntersecting);
+        if (entry.isIntersecting && entry.target.classList.contains("hero__proof")) {
+          runProofStats();
+        }
       });
     }, { threshold: 0.02, rootMargin: "0px 0px -4% 0px" });
 
@@ -806,6 +883,184 @@
       element.open = Boolean(detailsPrintState.get(element));
     });
   });
+
+  const followModal = $("#followModal");
+  const followClose = $("#followClose");
+  const followCta = $("#followCta");
+  const FOLLOW_KEY = "cs-follow-seen";
+  let followClosing = false;
+
+  function closeFollowModal() {
+    if (!followModal || !followModal.open || followClosing) return;
+    followClosing = true;
+    safeStorage.set(FOLLOW_KEY, "1");
+    followModal.classList.add("is-closing");
+    window.setTimeout(() => {
+      if (typeof followModal.close === "function" && followModal.open) {
+        followModal.close();
+      } else {
+        followModal.removeAttribute("open");
+      }
+      followModal.classList.remove("is-closing");
+      followClosing = false;
+    }, 220);
+  }
+
+  if (followModal && safeStorage.get(FOLLOW_KEY) !== "1") {
+    window.setTimeout(() => {
+      if (lightbox && lightbox.open) return;
+      if (typeof followModal.showModal === "function") followModal.showModal();
+      else followModal.setAttribute("open", "");
+    }, 900);
+  }
+  if (followClose) followClose.addEventListener("click", closeFollowModal);
+  if (followCta) followCta.addEventListener("click", closeFollowModal);
+  if (followModal) {
+    followModal.addEventListener("click", (event) => {
+      if (event.target === followModal) closeFollowModal();
+    });
+    followModal.addEventListener("cancel", (event) => {
+      event.preventDefault();
+      closeFollowModal();
+    });
+  }
+
+  /* ---------- smooth navigation & scrolling ---------- */
+  function smoothScrollTo(target) {
+    const offset = header && header.classList.contains("is-stuck") ? 80 : 104;
+    const max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    const startY = window.scrollY;
+    const endY = Math.max(0, Math.min(target.getBoundingClientRect().top + startY - offset, max));
+    const distance = endY - startY;
+    if (Math.abs(distance) < 2) return;
+
+    if (prefersReducedMotion) {
+      window.scrollTo({ top: endY, behavior: "instant" });
+      return;
+    }
+
+    const root = document.documentElement;
+    const previousBehavior = root.style.scrollBehavior;
+    root.style.scrollBehavior = "auto";
+
+    const duration = Math.min(880, Math.max(420, Math.abs(distance) * 0.42));
+    const startTime = performance.now();
+
+    function frame(now) {
+      const t = Math.min((now - startTime) / duration, 1);
+      const eased = 1 - Math.pow(1 - t, 3);
+      window.scrollTo(0, startY + distance * eased);
+      if (t < 1) {
+        window.requestAnimationFrame(frame);
+      } else {
+        root.style.scrollBehavior = previousBehavior;
+      }
+    }
+    window.requestAnimationFrame(frame);
+  }
+
+  document.addEventListener("click", (event) => {
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || link.getAttribute("href") === "#") return;
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+
+    const hash = link.getAttribute("href");
+    let target = null;
+    try { target = document.getElementById(decodeURIComponent(hash.slice(1))); } catch (error) { /* noop */ }
+    if (!target) return;
+
+    event.preventDefault();
+    if (menuOpen) setMenu(false, false);
+    if (window.history && window.history.pushState) window.history.pushState(null, "", hash);
+    smoothScrollTo(target);
+    if (target.hasAttribute("tabindex")) target.focus({ preventScroll: true });
+  });
+
+  /* ---------- fade in on letters / words while scrolling ---------- */
+  const LETTER_SELECTOR = ".hero__first, .hero__eyebrow, .hero__tagline, .hero__meta, .display, .brand__name, .brand__role, .footer__name";
+  const WORD_SELECTOR = ".about__lead, .lead, .contact__lead, .footer__close, .hero__last";
+
+  function splitForFade(element, mode) {
+    const text = element.textContent.trim();
+    element.dataset.fadeText = text;
+    if (!text) return [];
+
+    element.textContent = "";
+    element.setAttribute("aria-label", text);
+    element.classList.add("has-letter-fade");
+
+    const fragment = document.createDocumentFragment();
+    const units = [];
+    const tokens = text.split(/(\s+)/);
+    tokens.forEach((token) => {
+      if (!token) return;
+      if (/^\s+$/.test(token)) {
+        fragment.appendChild(document.createTextNode(" "));
+        return;
+      }
+      if (mode === "letters") {
+        // Keep each word unbreakable: browsers allow line breaks between inline-blocks,
+        // so loose letter spans would split words in half on narrow or balanced lines.
+        const word = document.createElement("span");
+        word.className = "fade-word";
+        word.setAttribute("aria-hidden", "true");
+        Array.from(token).forEach((char) => {
+          const span = document.createElement("span");
+          span.className = "fade-unit";
+          span.textContent = char;
+          word.appendChild(span);
+          units.push(span);
+        });
+        fragment.appendChild(word);
+        return;
+      }
+      const span = document.createElement("span");
+      span.className = "fade-unit";
+      span.setAttribute("aria-hidden", "true");
+      span.textContent = token;
+      fragment.appendChild(span);
+      units.push(span);
+    });
+    element.appendChild(fragment);
+
+    const step = mode === "letters" ? 0.024 : 0.045;
+    const cap = mode === "letters" ? 0.72 : 0.8;
+    units.forEach((unit, index) => {
+      unit.style.transitionDelay = Math.min(index * step, cap).toFixed(3) + "s";
+    });
+    return units;
+  }
+
+  const fadeTargets = $$(LETTER_SELECTOR + ", " + WORD_SELECTOR).filter((element) => {
+    return !element.children.length && !element.closest(".site-header");
+  });
+
+  let letterObserver = null;
+  if (!prefersReducedMotion && "IntersectionObserver" in window) {
+    letterObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-letter-visible");
+        letterObserver.unobserve(entry.target);
+      });
+    }, { threshold: 0.06, rootMargin: "0px 0px -4% 0px" });
+  }
+
+  refreshLetterFades = function () {
+    fadeTargets.forEach((element) => {
+      const mode = element.matches(LETTER_SELECTOR) ? "letters" : "words";
+      const wasVisible = element.classList.contains("is-letter-visible");
+      splitForFade(element, mode);
+      if (prefersReducedMotion || !letterObserver) {
+        element.classList.add("is-letter-visible");
+      } else if (wasVisible || element.getBoundingClientRect().top < window.innerHeight * 0.96) {
+        element.classList.add("is-letter-visible");
+      } else {
+        element.classList.remove("is-letter-visible");
+        letterObserver.observe(element);
+      }
+    });
+  };
 
   applyLanguage(lang);
   onScroll();

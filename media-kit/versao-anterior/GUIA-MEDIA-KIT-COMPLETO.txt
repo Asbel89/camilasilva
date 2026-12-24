@@ -1,0 +1,378 @@
+================================================================================
+GUIA COMPLETO DE CONTEÚDO + ESPECIFICAÇÕES DO MEDIA KIT — CAMILA SILVA
+Para recriar o media kit em qualquer outra ferramenta (Canva, InDesign, Figma,
+PDF, site etc.). Tudo abaixo está sincronizado com os PDFs finais atualizados:
+  - Camila-Silva-Media-Kit-PT.pdf (português, 8 páginas)
+  - Camila-Silva-Media-Kit.pdf    (inglês, 8 páginas)
+  - Tudo-Sobre-Camila-Silva.txt   (bio/info completa)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. IDENTIDADE, CONTATOS E NÚMEROS
+--------------------------------------------------------------------------------
+Nome: Camila Silva
+Título PT: Bailarina e Modelo de Samba Profissional
+Título EN: Professional Samba Dancer & Model
+Selo: Rainha do Carnaval no Brasil e no exterior / Queen of Carnival in Brazil and internationally
+Projeto: Fundadora da Sambando com Arte
+Base: Dublin, Irlanda / Dublin, Ireland
+Território: Brasil / Brazil (🇧🇷)
+Idiomas de trabalho: PT · EN · ES
+Experiência: 21+ anos
+Alcance: 4 continentes (Europa, África, Ásia e América do Norte)
+Formatos: Apresentação · Workshop · Residência · Aulas / Performance · Workshop · Residency · Classes
+
+Instagram: @iamcamilasilva  |  https://instagram.com/iamcamilasilva
+Email (único contato, imprensa e contratações): Contatorainhacamilasilva@gmail.com
+
+Métricas do Instagram (capa):
+  PT: 1.743 PUBLICAÇÕES  |  275 mil SEGUIDORES  |  623 SEGUINDO  |  21+ ANOS DE EXPERIÊNCIA
+  EN: 1,743 POSTS        |  275K FOLLOWERS     |  623 FOLLOWING  |  21+ YEARS OF EXPERIENCE
+
+Frase-síntese:
+  PT: "Trazendo o mais alto nível da cultura do samba brasileiro para o mundo."
+  EN: "Bringing the highest level of Brazilian samba culture to the world."
+
+NÃO USAR (dados antigos/removidos):
+  +353 85 817 2621 (telefone antigo), WhatsApp, "8.949 fotos" / "8,949 photos".
+
+--------------------------------------------------------------------------------
+2. TEXTO COMPLETO — PÁGINA A PÁGINA (PT + EN)
+--------------------------------------------------------------------------------
+
+[PÁGINA 1 — CAPA]
+Cabeçalho pequeno dourado: PRESS KIT · MEDIA KIT
+Título (44 pt): Camila Silva
+Subtítulo (13 pt):
+  PT: Bailarina e Modelo de Samba Profissional
+  EN: Professional Samba Dancer & Model
+Linhas pequenas:
+  PT: 👑 RAINHA DO CARNAVAL DO BRASIL
+      DUBLIN | IRLANDA
+      🌍 CONTRATAÇÕES INTERNACIONAIS
+  EN: 👑 SAMBA QUEEN BRASIL
+      DUBLIN | IRELAND
+      🌍 INTERNATIONAL BOOKINGS
+Faixa de 4 números (21 pt dourado + rótulo 6,2 pt):
+  PT: 1.743 / PUBLICAÇÕES  ·  275 mil / SEGUIDORES  ·  623 / SEGUINDO  ·  21+ / ANOS DE EXPERIÊNCIA
+  EN: 1,743 / POSTS        ·  275K / FOLLOWERS     ·  623 / FOLLOWING  ·  21+ / YEARS OF EXPERIENCE
+Rodapé: esquerda dourado "CAMILA SILVA" (espaçado); direita cinza
+  PT: MEDIA KIT · BAILARINA E MODELO DE SAMBA PROFISSIONAL
+  EN: MEDIA KIT · PROFESSIONAL SAMBA DANCER & MODEL
+Imagem: banner horizontal no topo (ver seção 3).
+
+[PÁGINA 2 — PERFIL / PROFILE]
+Eyebrow: PERFIL / PROFILE
+Barra superior: "@ I A M C A M I L A S I LVA" (esq., dourado) + "Contatorainhacamilasilva@gmail.com" (dir.)
+Título (20 pt):
+  PT: Samba brasileiro levado ao palco mundial.
+  EN: Brazilian samba, carried to the world stage.
+Parágrafo 1:
+  PT: Camila Silva é uma bailarina, instrutora e embaixadora cultural brasileira com experiência
+      internacional e mais de 21 anos de atuação profissional no Carnaval, em palco e em
+      intercâmbio cultural.
+  EN: Camila Silva is an internationally experienced Brazilian samba dancer, instructor and
+      cultural ambassador with over 21 years of professional experience in Carnival, stage
+      performance and international cultural exchange.
+Parágrafo 2:
+  PT: Seu trabalho vai além da apresentação. Camila ensina samba como linguagem cultural,
+      conectando técnica, ritmo e expressão corporal às raízes afro-brasileiras do Carnaval
+      brasileiro.
+  EN: Her work goes beyond performance. Camila teaches samba as a cultural language,
+      connecting technique, rhythm and body expression with the Afro-Brazilian roots of
+      Brazilian Carnival.
+Parágrafo 3:
+  PT: Com experiência internacional na Europa, África, Ásia e América do Norte, Camila
+      apresenta aulas, workshops e experiências culturais imersivas enraizadas na tradição
+      brasileira, para públicos brasileiros e não brasileiros, festivais, instituições
+      culturais e escolas de dança profissional.
+  EN: With international experience across Europe, Africa, Asia and North America, Camila
+      delivers samba classes, workshops and immersive cultural experiences rooted in
+      Brazilian tradition, designed for Brazilian and non-Brazilian audiences, festivals,
+      cultural institutions and professional dance schools.
+Destaques numerados (01 / 02 / 03):
+  PT 01: Fundadora da Sambando com Arte — dedicada à preservação, à educação e à difusão
+         internacional da cultura afro-brasileira do samba.
+  PT 02: Rainha do Carnaval no Brasil e no exterior, representando a cultura do samba
+         brasileiro no mais alto nível.
+  PT 03: Enraizada na herança afro-brasileira — respeitosa, contextualizada e
+         historicamente consciente.
+  EN 01: Founder of Sambando com Arte — dedicated to the preservation, education and
+         international dissemination of Afro-Brazilian samba culture.
+  EN 02: Queen of Carnival in Brazil and internationally, representing Brazilian samba
+         culture at the highest level.
+  EN 03: Rooted in Afro-Brazilian heritage — respectful, contextual and historically aware.
+Card lateral direito (sobre a foto de retrato):
+  Tag dourada: PROFESSIONAL · CARNIVAL · PALCO / PROFESSIONAL · CARNIVAL · STAGE
+  Campos (rótulo + valor):
+    PT: Base: Dublin, Irlanda | Território: 🇧🇷 Brasil | Idiomas de trabalho: PT · EN · ES
+        | Formato: Apresentação · Workshop · Residência
+    EN: Based in: Dublin, Ireland | Territory: 🇧🇷 Brazil | Working languages: PT · EN · ES
+        | Format: Performance · Workshop · Residency
+  Citação:
+    PT: "Trazendo o mais alto nível da cultura do samba brasileiro para o mundo."
+    EN: "Bringing the highest level of Brazilian samba culture to the world."
+
+[PÁGINA 3 — DESTAQUES DE CARREIRA & RECONHECIMENTO NACIONAL /
+             CAREER HIGHLIGHTS & NATIONAL RECOGNITION]
+Eyebrow: DESTAQUES DE CARREIRA & RECONHECIMENTO NACIONAL /
+         CAREER HIGHLIGHTS & NATIONAL RECOGNITION
+Título (20 pt):
+  PT: Camila Silva é reconhecida como uma das principais bailarinas de samba do Brasil.
+  EN: Camila Silva is recognized as one of the leading samba dancers in Brazil.
+Introdução:
+  PT: Sua carreira foi construída nos mais altos níveis do Carnaval brasileiro, do palco e da
+      representação cultural. Esse reconhecimento nacional é a base de sua presença
+      internacional.
+  EN: Her career was built at the highest levels of Brazilian Carnival, stage performance and
+      cultural representation. That national recognition forms the foundation of her
+      international presence.
+3 cards escuros (título 12 pt marfim, texto 9,4 pt):
+  01 PT: Liderança no Carnaval Brasileiro — Referência brasileira entre bailarinas de samba,
+         profissionais do Carnaval e produtores culturais, convidada a representar o Brasil
+         em intercâmbios culturais internacionais.
+  01 EN: Carnival Leadership Brazil — Brazilian reference among samba dancers, Carnival
+         professionals and cultural producers, invited to represent Brazil in international
+         cultural exchanges.
+  02 PT: Autoridade Cultural — Rainha do Carnaval no Brasil e no exterior, representando a
+         cultura do samba brasileiro no mais alto nível profissional e cultural.
+  02 EN: Cultural Authority — Queen of Carnival in Brazil and internationally, representing
+         Brazilian samba culture at the highest professional and cultural level.
+  03 PT: Carreira Profissional — Mais de 21 anos de experiência profissional no Carnaval
+         brasileiro, em apresentações e eventos culturais pelo país. Fundadora da Sambando
+         com Arte.
+  03 EN: Professional Career — Over 21 years of professional experience in Brazilian
+         Carnival, stage performances and cultural events across the country. Founder of
+         Sambando com Arte.
+Faixa final de fechamento:
+  PT: Seu trabalho representa o samba brasileiro em seu mais alto nível profissional e
+      cultural — enraizado na tradição e reconhecido internacionalmente.
+  EN: Her work represents Brazilian samba at its highest professional and cultural level —
+      rooted in tradition and recognized internationally.
+
+[PÁGINA 4 — EXPERIÊNCIA INTERNACIONAL / INTERNATIONAL EXPERIENCE]
+Eyebrow: EXPERIÊNCIA INTERNACIONAL / INTERNATIONAL EXPERIENCE
+Título (20 pt):
+  PT: Europa | África | Ásia | América do Norte
+  EN: Europe | Africa | Asia | North America
+Introdução:
+  PT: Camila Silva representou o samba brasileiro em quatro continentes, com apresentações,
+      workshops e experiências culturais imersivas para públicos internacionais, festivais e
+      instituições culturais.
+  EN: Camila Silva has represented Brazilian samba across four continents, delivering
+      performances, workshops and immersive cultural experiences for international
+      audiences, festivals and cultural institutions.
+Cards (2×2 + 1faixa inteira):
+  1) 2019 · Suécia · ESTOCOLMO / 2019 · Sweden · STOCKHOLM
+     PT: Rainha do Carnaval e Instrutora de Samba. Workshops, apresentações e programas de
+         intercâmbio cultural.  [TAG: RAINHA DO CARNAVAL · INSTRUTORA]
+     EN: Carnival Queen and Samba Instructor. Workshops, performances and cultural exchange
+         programs.  [TAG: QUEEN OF CARNIVAL · INSTRUCTOR]
+  2) 2019 · Cabo Verde · ÁFRICA / 2019 · Cabo Verde · AFRICA
+     PT: Embaixadora Cultural e Instrutora de Samba. Workshops e apresentações celebrando as
+         raízes afro-brasileiras.  [TAG: EMBAIXADORA CULTURAL · INSTRUTORA]
+     EN: Cultural Ambassador and Samba Instructor. Workshops and performances celebrating
+         Afro-Brazilian roots.  [TAG: CULTURAL AMBASSADOR · INSTRUCTOR]
+  3) 2022 · Alemanha · COBURGO / 2022 · Germany · COBURG
+     PT: Rainha do Carnaval e Instrutora Convidada. Apresentações em palco e workshops de
+         samba.  [TAG: RAINHA DO CARNAVAL · INSTRUTORA CONVIDADA]
+     EN: Carnival Queen & Guest Instructor. Stage performances and samba workshops.
+         [TAG: QUEEN OF CARNIVAL · GUEST INSTRUCTOR]
+  4) 2026 · Alemanha · STUTTGART / 2026 · Germany · STUTTGART
+     PT: Apresentação de samba e workshop cultural no rioca_hotel stuttgart, levando o ritmo
+         e a energia do Carnaval brasileiro ao público internacional na Alemanha.
+         [TAG: APRESENTAÇÃO · WORKSHOP DE SAMBA]
+     EN: Samba performance and cultural workshop at rioca_hotel stuttgart, bringing the
+         rhythm and energy of the Brazilian Carnival to international audiences in Germany.
+         [TAG: PERFORMANCE · SAMBA WORKSHOP]
+  5) ✦ Ásia e América do Norte / ✦ Asia & North America (faixa inteira)
+     PT: Programas de intercâmbio cultural, apresentações e workshops apresentados para
+         públicos internacionais, festivais e instituições culturais.
+         [TAG: APRESENTAÇÃO · WORKSHOP]
+     EN: Cultural exchange programs, performances and workshops presented for international
+         audiences, festivals and cultural institutions.
+         [TAG: PERFORMANCE · WORKSHOP]
+
+[PÁGINA 5 — NO PALCO / ON STAGE — VÍDEOS DE DANÇA / DANCE REELS]
+Eyebrow: NO PALCO / ON STAGE
+Título (20 pt): Vídeos de Dança / Dance Reels
+Introdução:
+  PT: Momentos de apresentação do Carnaval brasileiro e de palcos internacionais — Carnaval
+      do Rio, Sapucaí, desfiles de moda e residências artísticas.
+  EN: Performance moments from Brazilian Carnival and international stages — Rio Carnival,
+      Sapucaí, fashion shows and international residencies.
+6 miniaturas verticais (2 linhas × 3 colunas), legenda 8 pt + "@IAMCAMILASILVA" dourado:
+  Linha 1: SAPUCAÍ · RIO DE JANEIRO | CARNAVAL · RIO DE JANEIRO | VICTORIA'S SECRET FASHION SHOW
+  Linha 2: TBT | RAINHA DE BATERIA · 2018 | BICAMPEÃ · CARNAVAL SP 2012
+Rodapé da seção:
+  PT: VÍDEOS COMPLETOS NO INSTAGRAM: @IAMCAMILASILVA
+  EN: FULL REELS ON INSTAGRAM: @IAMCAMILASILVA
+(No PDF atual os 6 espaços são cards vazios com borda; insira os prints dos reels do
+Instagram @iamcamilasilva ou os arquivos de vídeo/foto correspondentes.)
+
+[PÁGINA 6 — ENSINO & MÉTODO / TEACHING & METHOD]
+Eyebrow: ENSINO & MÉTODO / TEACHING & METHOD
+Título (20 pt):
+  PT: Como o samba brasileiro é ensinado a públicos internacionais
+  EN: How Brazilian samba is taught to international audiences
+Introdução:
+  PT: A abordagem pedagógica de Camila Silva combina precisão técnica, contexto cultural e
+      aprendizado corporal, pensados para estudantes não brasileiros e para bailarinas
+      brasileiras interessadas em formação de samba de nível internacional. Sua metodologia
+      traduz o samba como linguagem cultural viva — acessível, envolvente e respeitosa em
+      relação às raízes afro-brasileiras — e já foi aplicada com sucesso na Europa, África,
+      Ásia e América do Norte, em workshops, residências e programas culturais.
+  EN: Camila Silva's teaching approach combines technical precision, cultural context and
+      embodied learning, designed for non-Brazilian students and for Brazilian dancers
+      interested in international-level samba education. Her methodology translates samba as
+      a living cultural language — accessible, engaging and respectful of its Afro-Brazilian
+      roots — and has been successfully applied in Europe, Africa, Asia and North America,
+      in workshops, residencies and cultural programs.
+4 pilares (cards brancos 2×2, número grande 31 pt, título 12,4 pt dourado, texto 9,8 pt):
+  1 PT: Técnica e Ritmo — Passos fundamentais do samba, estrutura rítmica e coordenação,
+        adaptados a diferentes níveis de experiência e contextos culturais.
+  1 EN: Technique & Rhythm — Fundamental samba steps, rhythm structure and coordination,
+        adapted to different experience levels and cultural backgrounds.
+  2 PT: Contexto Cultural — Entender o samba além do movimento: história, cultura do
+        Carnaval e herança afro-brasileira como parte do processo de aprendizagem.
+  2 EN: Cultural Context — Understanding samba beyond movement: history, Carnival culture
+        and Afro-Brazilian heritage as part of the learning process.
+  3 PT: Expressão Corporal e Presença — Postura, fluidez, interpretação musical e confiança,
+        desenvolvendo uma expressão de samba autêntica.
+  3 EN: Body Expression & Presence — Posture, fluidity, musical interpretation and
+        confidence, developing authentic samba expression.
+  4 PT: Aprendizado Progressivo — Aulas estruturadas do nível iniciante ao avançado,
+        garantindo clareza, segurança e desenvolvimento contínuo para participantes
+        internacionais e bailarinas brasileiras em busca de formação avançada.
+  4 EN: Progressive Learning — Classes structured from beginner to advanced levels,
+        ensuring clarity, safety and continuous development for international participants
+        and Brazilian dancers seeking advanced training.
+
+[PÁGINA 7 — PROGRAMAS & WORKSHOPS / PROGRAMS & WORKSHOPS]
+Eyebrow: PROGRAMAS & WORKSHOPS / PROGRAMS & WORKSHOPS
+Título (20 pt):
+  PT: Aulas · Workshops · Residências
+  EN: Classes · Workshops · Residencies
+Introdução:
+  PT: Camila Silva oferece programas estruturados de samba para públicos internacionais e
+      bailarinas brasileiras, incluindo instituições culturais, festivais e escolas de dança
+      profissional. Os programas são adaptáveis a diferentes formatos, tamanhos de grupo e
+      níveis de experiência.
+  EN: Camila Silva offers structured samba programs designed for international audiences and
+      Brazilian dancers, including cultural institutions, festivals and professional dance
+      schools. Programs are adaptable to different formats, group sizes and experience levels.
+5 programas (4 cards 2×2 + 1 faixa inteira; duração dourada alinhada à direita):
+  1 PT: Fundamentos do Samba  ·  60–90 MIN  — Técnica, ritmo e coordenação. Indicado para
+        públicos internacionais e bailarinas brasileiras em busca de refinamento técnico.
+  1 EN: Fundamentals of Samba  ·  60–90 MIN  — Technique, rhythm and coordination. Suitable
+        for international audiences and Brazilian dancers seeking technical refinement.
+  2 PT: Samba Brasileiro & Experiência do Carnaval  ·  2–3 HORAS  — Workshops imersivos
+        combinando dança, cultura e história do Carnaval.
+  2 EN: Brazilian Samba & Carnival Experience  ·  2–3 HOURS  — Immersive workshops combining
+        dance, culture and Carnival history.
+  3 PT: Raízes Afro-Brasileiras & Samba  ·  2–3 HORAS  — Explorando o samba como expressão
+        e identidade cultural afro-brasileira.
+  3 EN: Afro-Brazilian Roots & Samba  ·  2–3 HOURS  — Exploring samba as Afro-Brazilian
+        cultural expression and identity.
+  4 PT: Presença de Palco & Performance de Samba  ·  2–3 HORAS  — Interpretação musical,
+        expressão corporal e confiança de palco.
+  4 EN: Stage Presence & Samba Performance  ·  2–3 HOURS  — Musical interpretation, body
+        expression and stage confidence.
+  5 PT: Programa de Residência de Samba  ·  3–7 DIAS  — Experiências artísticas e educativas
+        de vários dias para instituições e festivais.
+  5 EN: Samba Residency Program  ·  3–7 DAYS  — Multi-day artistic and educational
+        experiences for institutions and festivals.
+
+[PÁGINA 8 — CONTRATAÇÕES & CONTATO / BOOKINGS & CONTACT]
+Barra superior: "@ I A M C A M I L A S I LVA" (esq.) + email (dir.)
+Faixa decorativa horizontal no topo (PNG 1372×275)
+Eyebrow: CONTRATAÇÕES & CONTATO / BOOKINGS & CONTACT
+Título (20 pt): Contratações Internacionais / International Bookings
+Texto:
+  PT: Camila Silva está disponível para contratações internacionais, incluindo
+      apresentações, workshops, residências e programas culturais. Os programas são sob
+      medida para festivais, instituições culturais, escolas de dança e eventos especiais.
+  EN: Camila Silva is available for international bookings, including performances,
+      workshops, residencies and cultural programs. Programs are tailored for festivals,
+      cultural institutions, dance schools and special events.
+Bloco de contato (esquerda):
+  Rótulo sobre fundo escuro: IMPRENSA & CONTRATAÇÕES INTERNACIONAIS /
+                             PRESS & INTERNATIONAL BOOKINGS
+  Instagram (dourado 9,4 pt): @iamcamilasilva
+  Email (dourado 9,4 pt) + pílula "EMAIL": Contatorainhacamilasilva@gmail.com
+Coluna direita — "Ideal para" / "Ideal for" (10,4 pt dourado) + 5 itens com ✦ dourado:
+  PT: Carnavais & festivais no mundo todo
+      Instituições culturais & museus
+      Escolas de dança profissional
+      Marcas, turismo & turismo cultural
+      Shows e eventos especiais
+  EN: Carnivals & festivals worldwide
+      Cultural institutions & museums
+      Professional dance schools
+      Brands, tourism & cultural tourism
+      Stage shows & special events
+Nota abaixo da lista:
+  PT: Os programas são adaptáveis a diferentes formatos, tamanhos de grupo e níveis de
+      experiência. Residências podem ser desenhadas para programas artísticos de vários dias.
+  EN: Programs are adaptable to different formats, group sizes and experience levels.
+      Residencies can be tailored for multi-day artistic programs.
+Assinatura central inferior (com foto circular ~45 pt):
+  Camila Silva (11 pt)
+  BAILARINA E MODELO DE SAMBA / SAMBA DANCER & MODEL (7,2 pt dourado espaçado)
+  PT: Trazendo o mais alto nível da cultura do samba brasileiro para o mundo.
+  EN: Bringing the highest level of Brazilian samba culture to the world.
+  @ I A M C A M I L A S I LVA   ·   © 2 0 2 6 C A M I L A S I LVA
+
+--------------------------------------------------------------------------------
+3. ESPECIFICAÇÕES VISUAIS / DESIGN
+--------------------------------------------------------------------------------
+Formato: A4 retrato, 594,96 × 841,92 pt (210 × 297 mm), 8 páginas, versões PT e EN
+com layout idêntico.
+Margens: conteúdo principal x = 60,8 → 535 pt (~21 mm); cabeçalho/rodapé x = 42,8 → 552 pt
+(~15 mm). Cabeçalho y ≈ 67–74, rodapé y ≈ 769–776.
+
+Paleta (hex):
+  Títulos / tinta: #111111   (cards escuros: #14121f / #0b0a12)
+  Texto corpo:     #333333   (texto secundário: #5c5548, #666666)
+  Dourado:         #8a6a17   (pílulas/destaques: #9c6f1b; estrelas/brilho: #d8a63c)
+  Marfim / ivory:  #f4efe4   (bordas: #e2ddce)
+  Fundo creme p2:  #fffdf7   (branco: #ffffff)
+  Email no header: #777777 (páginas claras) / #f4efe4 (páginas 2 e 8, sobre faixa escura
+                   translúcida a 55% de #121212)
+
+Tipografia:
+  Títulos e nomes de cards: serif editorial (Georgia / Fraunces)
+  Corpo, rótulos e números: sans geométrica (Arial / Instrument Sans)
+  Rótulos em caixa alta com tracking amplo (0,15–0,3 em)
+  Tamanhos: 44 pt (nome capa) · 21 pt (números da capa) · 20 pt (títulos de seção) ·
+            13 pt (subtítulo capa) · 12–12,6 pt (títulos de cards) · 10–10,5 pt
+            (intros/citações) · 9,4–9,8 pt (corpo) · 8 pt (legendas dos reels) ·
+            6,4–7,5 pt (eyebrows, cabeçalho, rodapé, tags)
+
+Elementos de estilo:
+  Linhas finas douradas (0,75 pt), bordas 1 pt #e2ddce, pílulas com borda fina e
+  texto dourado espaçado, cards brancos com borda marfim, cards escuros na p3,
+  estrela ✦ dourada nos bullets da p8 e na faixa "Ásia e América do Norte",
+  números grandes 01/02/03 dourados e 1/2/3/4 pretos, degrade branco à esquerda
+  na foto da capa para legibilidade do texto.
+
+Imagens incorporadas no PDF (exportadas em
+camilasilva/media-kit/imagens-para-recriar/):
+  capa-p1.jpg           1382×768  — banner da capa (= assets/img/hero.jpg)
+  retrato-p2-e-p8.jpg   1136×1600 — foto de retrato da p2 e avatar circular da p8
+                                    (= assets/img/profile.jpg)
+  faixa-p8.png          1372×275  — faixa decorativa horizontal do topo da p8
+  Obs.: no site, as fotos atuais são hero-desktop.jpg (desktop), hero-mobile.jpg (mobile),
+  about-camila.jpg (sobre) e contact.jpg (contato), na pasta assets/img/.
+
+--------------------------------------------------------------------------------
+4. BIO RESUMIDA (para textos de imprensa / descrição)
+--------------------------------------------------------------------------------
+PT: Camila Silva é bailarina, instrutora e embaixadora cultural brasileira, Rainha do
+Carnaval com mais de 21 anos de carreira, que leva o samba brasileiro e suas raízes
+afro-brasileiras a palcos, festivais, instituições e escolas de dança em quatro continentes.
+
+EN: Camila Silva is a Brazilian samba dancer, instructor and cultural ambassador, Queen of
+Carnival with over 21 years of experience, bringing Brazilian samba and its Afro-Brazilian
+roots to stages, festivals, institutions and dance schools across four continents.
+================================================================================
