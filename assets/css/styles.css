@@ -537,6 +537,10 @@ svg{display:block}
 .hero__scroll:hover i::after{opacity:1}
 
 /* ---------- about ---------- */
+@media (min-width:901px){
+  #sobre .section-head{grid-template-columns:1fr;gap:1rem}
+  #sobreTitle{max-width:none}
+}
 .about__grid{
   display:grid;
   grid-template-columns:repeat(12,minmax(0,1fr));
